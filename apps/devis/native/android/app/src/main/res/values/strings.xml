@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Devis ACSE</string>
+    <string name="title_activity_main">Devis ACSE</string>
+    <string name="package_name">com.acse.devis</string>
+    <string name="custom_url_scheme">com.acse.devis</string>
+</resources>
