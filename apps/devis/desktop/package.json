@@ -1,0 +1,56 @@
+{
+  "name": "devis-acse",
+  "productName": "Devis ACSE",
+  "version": "1.0.0",
+  "description": "Logiciel de devis, factures et gestion commerciale ACSE Security",
+  "author": "ACSE Security Solutions",
+  "private": true,
+  "main": "main.js",
+  "scripts": {
+    "start": "node scripts/copy-app.js && electron .",
+    "build": "node scripts/copy-app.js",
+    "dist:win": "node scripts/copy-app.js && electron-builder --win nsis --x64",
+    "dist:linux": "node scripts/copy-app.js && electron-builder --linux AppImage deb"
+  },
+  "build": {
+    "appId": "com.acse.devis",
+    "productName": "Devis ACSE",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "main.js",
+      "preload.js",
+      "app/**/*"
+    ],
+    "extraResources": [],
+    "win": {
+      "target": [
+        "nsis"
+      ],
+      "icon": "app/icons/icon-512.png"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true
+    },
+    "linux": {
+      "target": [
+        "AppImage",
+        "deb"
+      ],
+      "category": "Office",
+      "icon": "app/icons/icon-512.png",
+      "maintainer": "ACSE Security Solutions <contact@acse.local>",
+      "synopsis": "Devis & factures ACSE",
+      "description": "Logiciel de devis, factures et gestion commerciale ACSE Security."
+    }
+  },
+  "devDependencies": {
+    "electron": "^33.2.0",
+    "electron-builder": "^25.1.8"
+  },
+  "homepage": "https://www.instagram.com/acse.s.solutions"
+}

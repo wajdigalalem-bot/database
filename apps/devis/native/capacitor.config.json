@@ -1,0 +1,8 @@
+{
+  "appId": "com.acse.devis",
+  "appName": "Devis ACSE",
+  "webDir": "www",
+  "server": { "androidScheme": "https" },
+  "ios": { "contentInset": "automatic" },
+  "android": { "allowMixedContent": false }
+}
